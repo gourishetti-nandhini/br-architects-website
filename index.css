@@ -1,0 +1,369 @@
+.bg_name {
+    background-image: url("https://res.cloudinary.com/ddbrt0vrg/image/upload/v1756185594/architect_xoy5ay.jpg");
+    background-size: cover;
+    height: 80vh;
+    width: 100vw;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+}
+
+.span_element {
+    color: white;
+    font-size: 40px;
+    padding: 10px;
+    background-color: black;
+}
+
+.heading_element {
+    color: white;
+    font-size: 40px;
+    padding: 10px;
+    font-family: "Lato", sans-serif;
+    font-weight: normal;
+}
+
+.nav_bar {
+    background-color: white;
+    height: 60px;
+    margin: 10px;
+    color: black;
+    display: flex;
+    flex-direction: row;
+    padding-right: 10px;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    justify-content: space-between;
+
+}
+
+a {
+    text-decoration: none;
+    color: black;
+    font-size: 20px;
+    padding: 10px;
+
+}
+
+a:hover {
+    background-color: rgb(205, 197, 197);
+    height: 30px;
+}
+
+.logo {
+    font-size: 25px;
+    padding: 10px;
+    margin: 10px;
+    display: flex;
+    flex-direction: row;
+    justify-content: start;
+}
+
+.nav_elements {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    list-style-type: none;
+}
+
+li {
+    text-decoration: none;
+    margin: 0 10px;
+}
+
+.span {
+    font-weight: bold;
+}
+
+.hamburger {
+    display: none;
+    font-size: 30px;
+    padding: 10px;
+    cursor: pointer;
+}
+
+.heading {
+    margin-top: 20px;
+    padding: 20px;
+    font-size: 20px;
+    font-weight: normal;
+    font-family: "Roboto", sans-serif;
+}
+
+hr {
+    width: 95%;
+}
+
+.para1 {
+    color: white;
+    position: absolute;
+    top: 0px;
+    left: 0px;
+}
+
+.each_para {
+    padding: 10px;
+    background-color: black;
+    height: 40px;
+    width: 150px;
+}
+
+.project_page {
+    padding-top: 10px;
+    margin: 10px;
+    gap:20px;
+    display:grid;
+    grid-template-columns: repeat(4, 2fr);
+    grid-template-rows: repeat(2, 1fr); 
+}
+
+.each_card1 {
+    background-image: url("https://www.w3schools.com/w3images/house5.jpg");
+    background-size: cover;
+    height: 200px;
+    width: 280px;
+}
+
+.each_card2 {
+    background-image: url("https://www.w3schools.com/w3images/house2.jpg");
+    background-size: cover;
+    height: 200px;
+    width: 280px;
+}
+
+.each_card3 {
+    background-image: url("https://www.w3schools.com/w3images/house3.jpg");
+    background-size: cover;
+    height: 200px;
+    width: 280px;
+}
+
+.each_card4 {
+    background-image: url("https://www.w3schools.com/w3images/house4.jpg");
+    background-size: cover;
+    height: 200px;
+    width: 280px;
+}
+
+.each_card5 {
+    background-image: url("https://www.w3schools.com/w3images/house2.jpg");
+    background-size: cover;
+    height: 200px;
+    width: 280px;
+}
+
+.each_card6 {
+    background-image: url("https://www.w3schools.com/w3images/house5.jpg");
+    background-size: cover;
+    height: 200px;
+    width: 280px;
+}
+
+.each_card7 {
+    background-image: url("https://www.w3schools.com/w3images/house4.jpg");
+    background-size: cover;
+    height: 200px;
+    width: 280px;
+}
+
+.each_card8 {
+    background-image: url("https://www.w3schools.com/w3images/house3.jpg");
+    background-size: cover;
+    height: 200px;
+    width: 280px;
+}
+
+.each_card1,
+.each_card2,
+.each_card3,
+.each_card4,
+.each_card5,
+.each_card6,
+.each_card7,
+.each_card8 {
+    position: relative;
+}
+
+.about_section_para {
+    padding: 10px;
+    margin: 10px;
+    font-size: 20px;
+    font-family: "Lato", sans-serif;
+}
+
+h2 {
+    padding: 10px;
+    margin: 10px;
+    font-weight: normal;
+    font-family: "Lato", sans-serif;
+}
+
+.about_section {
+    padding-top: 15px;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: repeat(1, 1fr);
+}
+
+.image {
+    height: 20vh;
+    width: 20vw;
+}
+
+.h1 {
+    font-size: 25px;
+    font-weight: normal;
+}
+
+.ab_each_section {
+    font-family: "Lato", sans-serif;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    text-align: center;
+    padding: 15px;
+    margin: 10px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.h2 {
+    font-weight: normal;
+    font-size: 15px;
+    color: grey;
+
+}
+
+p {
+    font-size: 20px;
+}
+
+button {
+    height: 30px;
+    width: 200px;
+    background-color: #1f1f14;
+    color: white;
+    font-size: 20px;
+    border: 0px;
+    text-align: center;
+}
+
+button:hover {
+    background-color: #ccc;
+    color: black;
+}
+
+h3 {
+    font-family: "Lato", sans-serif;
+    font-weight: normal;
+    font-size: 25px;
+    padding: 10px;
+    margin: 10px;
+}
+
+p {
+    font-family: "Lato", sans-serif;
+    padding: 10px;
+    margin: 10px;
+}
+
+.name {
+    height: 30%;
+    width: 90%;
+    padding: 10px;
+    margin: 10px;
+}
+
+.btn {
+    background-color: black;
+    border: 0px;
+    color: white;
+    width: 250px;
+    height: 50px;
+    padding: 10px;
+    margin: 10px;
+
+}
+
+.paragraph {
+    background-color: black;
+    color: white;
+    text-align: center;
+    height: 40px;
+}
+
+.image1 {
+    width: 100%;
+}
+
+@media (max-width:576px){
+    .project_page{
+        grid-template-columns: 1fr;
+    }
+    .about_section{
+        grid-template-columns: 1fr;
+    }
+    .figure{
+        width: 100vw;
+    }
+    .nav_elements{
+        width: 100%;
+        justify-content: space-between;
+        padding-right:10px;
+    }
+    a{
+        font-size: 15px;
+        padding: 5px;
+    }
+    .nav_bar{
+        width:100%;
+        justify-content: space-between;
+        padding-right: 10px;
+    }
+    .each_card1,
+.each_card2,
+.each_card3,
+.each_card4,
+.each_card5,
+.each_card6,
+.each_card7,
+.each_card8 {
+    width: 100vw;
+    height: 30vh;
+}
+}
+
+@media (min-width:768px){
+   .about_section{
+        grid-template-columns: repeat(2,1fr);
+    }
+    .figure{
+        width: 100vw;
+    }
+    .project_page{
+        grid-template-columns: repeat(2,1fr);
+    }
+}
+@media (min-width:992px){
+   .about_section{
+        grid-template-columns: repeat(3,1fr);
+    }
+    .figure{
+        width: 100vw;
+    }
+    .project_page{
+        grid-template-columns: repeat(3,1fr);
+    }
+}
+@media (min-width:1200px){
+   .about_section{
+        grid-template-columns: repeat(4,1fr);
+    }
+    .figure{
+        width: 100vw;
+    }
+    .project_page{
+        grid-template-columns: repeat(4,1fr);
+    }
+}
